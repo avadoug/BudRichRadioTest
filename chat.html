@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>The Green Room | Bud Rich Radio Live Chat</title>
+    <meta name="description" content="Join The Green Room, a live Bud Rich Radio cannabis chat for growers, smokers, breeders, product people, industry voices, and curious visitors.">
+    <link rel="canonical" href="https://budrichradio.com/chat.html">
+    <meta property="og:title" content="The Green Room | Bud Rich Radio Live Chat">
+    <meta property="og:description" content="A live cannabis chat channel for growers, smokers, breeders, product people, and curious visitors.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://budrichradio.com/assets/images/bud-rich-radio-hero.png">
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="site-header">
+      <div class="ticker"><div class="ticker-news"><strong>Hot News</strong><a href="modern-loads-old-wires.html">Modern loads demand modern wiring paths.</a></div><nav class="ticker-links" aria-label="Quick links"><a href="contributors.html">Contributors</a><a href="contact.html">Contact</a></nav></div>
+      <nav class="nav container" aria-label="Primary navigation">
+        <a class="brand" href="index.html" aria-label="Bud Rich Radio home"><span class="brand-mark">BRR</span><span><strong>Bud Rich Radio</strong><em>Seed to smoke. No mids. No myths.</em></span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu"><span class="sr-only">Toggle navigation</span><span></span><span></span><span></span></button>
+        <div class="nav-menu" id="primary-menu">
+          <a href="index.html">Home</a>
+          <a href="articles.html">Articles</a>
+          <a href="listen.html">Listen</a>
+          <a href="resources.html">Resources</a>
+          <a href="community.html">Community</a>
+          <a href="chat.html" aria-current="page">Chat</a>
+          <a href="contributors.html">Contributors</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="content" class="chat-page">
+      <section class="chat-hero">
+        <div class="container chat-hero-inner">
+          <div>
+            <p class="eyebrow">Live cannabis channel</p>
+            <h1>The Green Room</h1>
+            <p>A live cannabis chat channel for growers, smokers, breeders, product people, industry voices, and anyone who likes their weed talk with actual substance.</p>
+          </div>
+          <div class="chat-signal" aria-label="Chat status panel">
+            <span class="signal-dot" data-connection-dot></span>
+            <strong data-connection-label>Preparing room</strong>
+            <span data-backend-label>Supabase-ready</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="chat-room container" data-chat-app>
+        <aside class="chat-side chat-left" aria-label="Channels and prompts">
+          <div class="chat-panel-head">
+            <span class="console-label">irc.budrichradio</span>
+            <strong>Channels</strong>
+          </div>
+          <div class="channel-list" role="list" data-channel-list></div>
+
+          <div class="spark-panel">
+            <div class="chat-panel-head">
+              <span class="console-label">topic sparks</span>
+              <strong>Light the thread</strong>
+            </div>
+            <div class="spark-list" data-spark-list>
+              <button type="button" data-spark="Strains">Strains</button>
+              <button type="button" data-spark="Terps">Terps</button>
+              <button type="button" data-spark="Grow Rooms">Grow Rooms</button>
+              <button type="button" data-spark="Breeding">Breeding</button>
+              <button type="button" data-spark="Product Reviews">Product Reviews</button>
+              <button type="button" data-spark="Industry News">Industry News</button>
+              <button type="button" data-spark="Edibles">Edibles</button>
+              <button type="button" data-spark="Solventless">Solventless</button>
+              <button type="button" data-spark="Events">Events</button>
+              <button type="button" data-spark="Gear">Gear</button>
+            </div>
+          </div>
+
+          <div class="strain-card">
+            <span class="console-label">strain of the moment</span>
+            <strong data-strain-name>Haze Signal</strong>
+            <p data-strain-prompt>Favorite terp profile: fruit, gas, chem, haze, funk, or dessert?</p>
+            <button class="mini-command" type="button" data-use-prompt>Use prompt</button>
+          </div>
+        </aside>
+
+        <section class="chat-core" aria-label="The Green Room chat">
+          <div class="join-panel" data-join-panel>
+            <div>
+              <p class="eyebrow">Join the room</p>
+              <h2>Pick a name and step into the circle.</h2>
+              <p>Respect the room. No illegal sales, no medical guarantees, no spam, no harassment, no doxxing, and no underage participation.</p>
+            </div>
+            <form class="join-form" data-join-form>
+              <label for="display-name">Display name</label>
+              <input id="display-name" name="displayName" type="text" maxlength="28" autocomplete="nickname" placeholder="e.g. ResinArchivist" required>
+
+              <div class="join-grid">
+                <label>
+                  <span>Role</span>
+                  <select name="role" data-role-select>
+                    <option>Grower</option>
+                    <option>Breeder</option>
+                    <option>Smoker</option>
+                    <option>Industry</option>
+                    <option>Product Maker</option>
+                    <option>Curious</option>
+                    <option>Guest</option>
+                  </select>
+                </label>
+                <label>
+                  <span>Vibe</span>
+                  <select name="status" data-status-select>
+                    <option>Just browsing</option>
+                    <option>Talking strains</option>
+                    <option>Grow help</option>
+                    <option>Industry chat</option>
+                    <option>Product talk</option>
+                    <option>Breeding nerd mode</option>
+                    <option>Smoke break</option>
+                  </select>
+                </label>
+              </div>
+
+              <button class="button primary" type="submit">Join Chat</button>
+              <p class="join-note" data-demo-note>Production chat uses Supabase Realtime. This room will use local demo storage until Supabase keys are configured.</p>
+            </form>
+          </div>
+
+          <div class="chat-header">
+            <div>
+              <span class="console-label" data-room-kicker>channel</span>
+              <h2 data-channel-title>#general</h2>
+              <p data-channel-topic>Open lounge for Bud Rich cannabis conversation.</p>
+            </div>
+            <div class="chat-mood">
+              <span>mood</span>
+              <strong data-mood-label>Quiet grow tent</strong>
+            </div>
+          </div>
+
+          <div class="pinned-notice">
+            <span>pinned</span>
+            <p>Welcome to the Green Room. Keep it respectful, keep it useful, no medical claims, no illegal sales, no spam. Talk cannabis like real humans.</p>
+          </div>
+
+          <div class="chat-state" data-chat-state role="status" aria-live="polite">Loading room...</div>
+          <div class="message-feed" data-message-feed role="log" aria-live="polite" aria-label="Chat messages"></div>
+
+          <form class="message-composer" data-message-form>
+            <label class="sr-only" for="chat-message">Message</label>
+            <textarea id="chat-message" name="message" rows="2" maxlength="600" placeholder="Drop a message, try /help, or type /me checks the cure jars." disabled></textarea>
+            <div class="composer-actions">
+              <span data-cooldown-label></span>
+              <button class="button primary" type="submit" disabled data-send-button>Send</button>
+            </div>
+          </form>
+        </section>
+
+        <aside class="chat-side chat-right" aria-label="Room details and moderation">
+          <details class="mobile-details" open>
+            <summary>Room info</summary>
+            <div class="online-panel">
+              <div class="chat-panel-head">
+                <span class="console-label">now around</span>
+                <strong>Recently active</strong>
+              </div>
+              <div class="online-list" data-online-list></div>
+            </div>
+
+            <div class="rules-panel">
+              <div class="chat-panel-head">
+                <span class="console-label">moderation</span>
+                <strong>Room rules</strong>
+              </div>
+              <ul>
+                <li>No illegal sales or sourcing requests.</li>
+                <li>No guaranteed medical cure claims.</li>
+                <li>No harassment, doxxing, spam links, or underage participation.</li>
+                <li>Report sketchy messages so future admin tools have a trail.</li>
+              </ul>
+            </div>
+
+            <div class="command-panel">
+              <div class="chat-panel-head">
+                <span class="console-label">old irc flavor</span>
+                <strong>Commands</strong>
+              </div>
+              <code>/help</code>
+              <code>/topic</code>
+              <code>/me action</code>
+              <code>/clear</code>
+            </div>
+          </details>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div><h2>Bud Rich Radio</h2><p>From seed to smoke, no mids, no myths. Cannabis knowledge, culture, conversation, education, entertainment, and community.</p></div>
+        <div><h3>Explore</h3><nav class="footer-links" aria-label="Footer explore links"><a href="articles.html">Articles</a><a href="listen.html">Listen</a><a href="resources.html">Resources</a><a href="community.html">Community</a><a href="chat.html">Chat</a></nav></div>
+        <div><h3>About</h3><nav class="footer-links" aria-label="Footer about links"><a href="about.html">Mission</a><a href="contributors.html">Contributors</a><a href="contact.html">Contact</a></nav></div>
+      </div>
+      <div class="container footer-bottom">Copyright (c) <span data-year>2026</span> <a href="https://budrichradio.com/">Bud Rich Radio</a> - from seed to smoke, no mids, no myths.</div>
+    </footer>
+
+    <script>
+      window.BUD_RICH_CHAT_CONFIG = window.BUD_RICH_CHAT_CONFIG || {
+        supabaseUrl: "",
+        supabaseAnonKey: ""
+      };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/chat.js"></script>
+  </body>
+</html>
